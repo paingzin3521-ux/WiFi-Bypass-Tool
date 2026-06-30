@@ -19,7 +19,7 @@ def banner():
     print("  ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝     ╚═╝  ╚═╝╚═╝  ╚═╝")
     print("="*56 + "\033[0m")
     print("\033[1;36m                 မင်္ဂလာပါ - PAING ZIN Project\033[0m")
-    print("\033[1;32m             Developer: TxiJuNaing | @paingzin789\033[0m")
+    print("\033[1;32m             Developer: TikTok Chou| @paingzin789\033[0m")
     print("\033[1;35m" + "="*56 + "\033[0m")
 
 def load_config():
